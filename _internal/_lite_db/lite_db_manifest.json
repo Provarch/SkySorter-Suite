@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_utc": "2026-12-05T21:09:56Z",
+  "generated_utc": "2026-12-06T21:13:00Z",
   "files": [
     {
       "name": "lite_db_1.bin",
@@ -79,8 +79,8 @@
     },
     {
       "name": "lite_db_16.bin",
-      "size": 4384244,
-      "sha": "4feaaf70a20c2215f52abe945ed2f3fae0508f72"
+      "size": 4447720,
+      "sha": "cdc4da64bd56ff3ce8f67c799d3cc3e9c60396c0"
     }
   ]
 }
