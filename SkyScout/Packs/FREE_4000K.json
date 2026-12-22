@@ -1,0 +1,28 @@
+{
+  "package": "FREE_4000K.sctd",
+  "release_date": "2026-12-22",
+  "definition_count": 9,
+  "model_types": [
+    "FREE"
+  ],
+  "counts_by_type": {
+    "FREE": 9
+  },
+  "series": [
+    "4000K"
+  ],
+  "side_paths": 24,
+  "skipped": 0,
+  "sha256": "b3dca780bc88c36f3ea5d13e879fc2ab96396d4a0ecf403101dafb44372b0ebd",
+  "model_ids": [
+    "4018488.621aefea0f56d",
+    "4344035.62d694c113cf6",
+    "4399849.62f2951543886",
+    "4423703.62fe74eb3396b",
+    "4524542.632f7a4db9586",
+    "4557374.6340318b64d71",
+    "4758704.63a4cb0c2fcb6",
+    "4797982.63b9e42190f68",
+    "4970691.63fb2536ee960"
+  ]
+}
