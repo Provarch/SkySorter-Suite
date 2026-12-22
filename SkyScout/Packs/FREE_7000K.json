@@ -1,0 +1,17 @@
+{
+  "package": "FREE_7000K.sctd",
+  "release_date": "2026-12-22",
+  "definition_count": 5,
+  "model_types": [
+    "FREE"
+  ],
+  "counts_by_type": {
+    "FREE": 5
+  },
+  "series": [
+    "7000K"
+  ],
+  "side_paths": 5,
+  "skipped": 0,
+  "sha256": "a1d101a874c11873632d2417a0f20e1d7a8e46b1e969ab2b2b12dba5a2a070a3"
+}
