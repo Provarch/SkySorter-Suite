@@ -1,0 +1,17 @@
+{
+  "package": "OM_7000K.sctd",
+  "release_date": "2026-12-22",
+  "definition_count": 13174,
+  "model_types": [
+    "OM"
+  ],
+  "counts_by_type": {
+    "OM": 13174
+  },
+  "series": [
+    "7000K"
+  ],
+  "side_paths": 32629,
+  "skipped": 1,
+  "sha256": "04ebbfc228adfe706a599a1e1f9749b5c9a1905587260a8494d2e9f10dcc056c"
+}
