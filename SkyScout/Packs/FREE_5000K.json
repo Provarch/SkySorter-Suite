@@ -1,0 +1,25 @@
+{
+  "package": "FREE_5000K.sctd",
+  "release_date": "2026-12-22",
+  "definition_count": 6,
+  "model_types": [
+    "FREE"
+  ],
+  "counts_by_type": {
+    "FREE": 6
+  },
+  "series": [
+    "5000K"
+  ],
+  "side_paths": 8,
+  "skipped": 0,
+  "sha256": "7d031e9c7d04c0785c5fda79e32a37ae9d06bf2c98d124a7c97204584a80938e",
+  "model_ids": [
+    "5078658.6420acef735e0",
+    "5262696.6464b2ed9ecbc",
+    "5461072.64afe6d87e25b",
+    "5585961.64e31b82245a9",
+    "5585967.64e31bf8daee4",
+    "5707894.651580fcc7afe"
+  ]
+}
