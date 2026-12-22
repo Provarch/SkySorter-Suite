@@ -1,0 +1,17 @@
+{
+  "package": "OM_8000K.sctd",
+  "release_date": "2026-12-22",
+  "definition_count": 11176,
+  "model_types": [
+    "OM"
+  ],
+  "counts_by_type": {
+    "OM": 11176
+  },
+  "series": [
+    "8000K"
+  ],
+  "side_paths": 29171,
+  "skipped": 0,
+  "sha256": "3e8ce72f8ced05e8e39caa150a34ea0267a978bea6f936447f3606cec08ea161"
+}
