@@ -1,19 +1,19 @@
 {
   "package": "OM_3000K.sctd",
-  "release_date": "2026-12-22",
-  "definition_count": 11314,
+  "release_date": "2026-12-23",
+  "definition_count": 11316,
   "model_types": [
     "OM"
   ],
   "counts_by_type": {
-    "OM": 11314
+    "OM": 11316
   },
   "series": [
     "3000K"
   ],
-  "side_paths": 17927,
+  "side_paths": 17931,
   "skipped": 0,
-  "sha256": "be42117deb5b325172643e526399de25772cb8e446471efa3cc67c5fa2d9e16b",
+  "sha256": "bdd6f72eb9ec797bbaad028e0ed3cc3b080e0abbc46f72bad966814ee9f508a0",
   "model_ids": [
     "3000004.5f43b40d967d7",
     "3000049.5f43b93989081",
@@ -11328,7 +11328,9 @@
     "3998383.620fb53fdd549",
     "3998645.620fd7988de92",
     "3998698.620fdc528828d",
-    "3999405.62107fc91e3c9"
+    "3999405.62107fc91e3c9",
+    "3026643.5f5cd803f23be",
+    "3026670.5f5cdc3701b35"
   ],
   "cover_url": "https://b4.3dsky.org/media/cache/models-list-webp/model_images/0000/0000/3999/3999405.62107fc91e3c9.jpeg"
 }
