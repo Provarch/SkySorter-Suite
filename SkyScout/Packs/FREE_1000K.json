@@ -1,19 +1,19 @@
 {
   "package": "FREE_1000K.sctd",
-  "release_date": "2026-12-22",
-  "definition_count": 71451,
+  "release_date": "2026-12-23",
+  "definition_count": 71471,
   "model_types": [
     "FREE"
   ],
   "counts_by_type": {
-    "FREE": 71451
+    "FREE": 71471
   },
   "series": [
     "1000K"
   ],
-  "side_paths": 32996,
+  "side_paths": 33022,
   "skipped": 11,
-  "sha256": "bfb1031638f9628a7751ad6a941bd80158644b9a83cd8883fbed3eeb53ccdba5",
+  "sha256": "65ca53e7231261b4da7fcb2d340d2072859c9b14d29217aead6cdda845caf95f",
   "model_ids": [
     "10.52683b7d80c19",
     "11.52683b7dc9800",
@@ -71465,7 +71465,27 @@
     "1999531.5b30f19c5b5db",
     "1999847.5b3112ccadb6c",
     "1999887.5b311bc1993d0",
-    "47319.527b3cc3c18a8"
+    "47319.527b3cc3c18a8",
+    "627254.57cf19e4e63cb",
+    "637915.57e29e98e0b13",
+    "642346.57e7c9dab1ce7",
+    "663678.57f89e2b3c82d",
+    "674098.58004fd92bcfa",
+    "697038.58144b8f4a5d4",
+    "697852.581502684c563",
+    "711504.5821df2f64a99",
+    "713300.58235d99b2b68",
+    "713986.58241320bf1a4",
+    "724908.582d863098b32",
+    "730850.58332028a6922",
+    "741248.583c3e9e997d1",
+    "766704.5851732a4f34a",
+    "781944.585d1840c9f53",
+    "859898.58923df63d031",
+    "1607399.5a52404c443dc",
+    "1761858.5aa4ed1d5d5a9",
+    "1842462.5acf02b1c29d9",
+    "1855967.5ad761f327706"
   ],
   "cover_url": "https://b4.3dsky.org/media/cache/models-list-webp/model_images/0000/0000/1999/1999887.5b311bc1993d0.jpeg"
 }
