@@ -3,6 +3,11 @@
   "product": "SkyScout",
   "releases": [
     {
+      "version": "0.1.33",
+      "track": "beta",
+      "text": "Change preview size or switch between Single and Multi while scouting. New requests use your changes. Downloads already in progress keep their settings."
+    },
+    {
       "version": "0.1.32",
       "track": "beta",
       "text": "Multiple mode shows the main preview during download. Side views appear from the bottom-left and continue counterclockwise."
