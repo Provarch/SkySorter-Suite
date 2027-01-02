@@ -6,11 +6,11 @@ Lite DB is SkyBridge's offline model lookup database. Use the GitHub method for 
 
 The repository is public. Downloads require no GitHub account, token, or credentials file.
 
-1. Open the [manifest commit history](https://github.com/Provarch/SkySorter-Suite/commits/main/_internal/_lite_db/lite_db_manifest.json) and copy the newest commit's full SHA. An agent can get the same SHA from the first result of the [public GitHub commits API](https://api.github.com/repos/Provarch/SkySorter-Suite/commits?sha=main&path=_internal%2F_lite_db%2Flite_db_manifest.json&per_page=1).
+1. Open the [manifest commit history](https://github.com/Provarch/SkySorter-Suite/commits/main/lite_db/lite_db_manifest.json) and copy the newest commit's full SHA. An agent can get the same SHA from the first result of the [public GitHub commits API](https://api.github.com/repos/Provarch/SkySorter-Suite/commits?sha=main&path=lite_db%2Flite_db_manifest.json&per_page=1).
 2. Download the manifest from the URL below, replacing the placeholders with the full commit SHA and `lite_db_manifest.json`. Use that same commit SHA for every volume named in the manifest's `files` list. Use a new destination folder so existing files stay separate. Volumes may reach the main branch before their manifest, so an unpinned URL can give you a mixed snapshot.
 
    ```text
-   https://raw.githubusercontent.com/Provarch/SkySorter-Suite/<commit-sha>/_internal/_lite_db/<filename>
+   https://raw.githubusercontent.com/Provarch/SkySorter-Suite/<commit-sha>/lite_db/<filename>
    ```
 
 3. Check that each listed `lite_db_*.bin` exists and matches its manifest `size` in bytes and `sha`. The `sha` is the Git blob SHA-1 of the ASCII header `blob <size>`, followed by a NUL byte and the file bytes. If any check fails, report the affected file and leave the snapshot marked incomplete.
