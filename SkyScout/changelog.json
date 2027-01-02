@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "product": "SkyScout",
+  "releases": [
+    {
+      "version": "0.1.32",
+      "track": "beta",
+      "text": "Multiple mode shows the main preview during download. Side views appear from the bottom-left and continue counterclockwise."
+    },
+    {
+      "version": "0.1.31",
+      "track": "beta",
+      "text": "Pack downloads also use Bridge’s trusted certificates to help on fresh Windows installations."
+    },
+    {
+      "version": "0.1.30",
+      "track": "stable",
+      "text": "Bridge downloads the compiled add-on from GitHub. Studio source is delivered separately."
+    },
+    {
+      "version": "0.1.29",
+      "track": "stable",
+      "text": "Determine models checks both IDs of an upgraded model to avoid scouting it twice."
+    }
+  ]
+}
